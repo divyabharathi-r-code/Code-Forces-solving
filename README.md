@@ -19,8 +19,8 @@ Problems are organized based on their **Codeforces difficulty rating**.
 
 | Rating | Problems Solved |
 | ------ | --------------- |
-| 800    | 40              |
-| 900    | 0               |
+| 800    | 41              |
+| 900    | 1               |
 | 1000   | 0               |
 | 1100+  | 0               |
 
